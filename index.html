@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم ورود و ثبت نام</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #f4f4f9;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            gap: 20px;
+            padding: 40px;
+            flex-wrap: wrap;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            width: 100%;
+            max-width: 400px;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        legend {
+            font-weight: bold;
+            color: #333;
+            padding: 0 5px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-size: 14px;
+            color: #555;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        select {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        .inline-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+        .inline-group label {
+            display: inline;
+            margin-bottom: 0;
+            cursor: pointer;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        .forgot-link {
+            display: block;
+            margin-top: 10px;
+            font-size: 13px;
+            color: #007BFF;
+            text-decoration: none;
+            text-align: center;
+        }
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================= فرم ورود ================= -->
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>فرم ورود</legend>
+            
+            <div class="form-group">
+                <label for="login-username">ایمیل یا نام کاربری:</label>
+                <input type="text" id="login-username" name="username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="login-password">رمز عبور:</label>
+                <input type="password" id="login-password" name="password" required>
+            </div>
+            
+            <div class="inline-group">
+                <input type="checkbox" id="remember-me" name="remember">
+                <label for="remember-me">مرا به خاطر بسپار</label>
+            </div>
+            
+            <button type="submit">ورود به حساب</button>
+            
+            <a href="#" class="forgot-link">رمز عبور خود را فراموش کرده‌اید؟</a>
+        </fieldset>
+    </form>
+
+    <!-- ================= فرم ثبت‌نام ================= -->
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>فرم ثبت‌نام</legend>
+            
+            <div class="form-group">
+                <label for="reg-fullname">نام و نام خانوادگی:</label>
+                <input type="text" id="reg-fullname" name="fullname" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="reg-email">ایمیل:</label>
+                <input type="email" id="reg-email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="reg-password">رمز عبور:</label>
+                <input type="password" id="reg-password" name="password" required>
+            </div>
+            
+            <!-- بخش اطلاعات تماس -->
+            <div class="form-group">
+                <label for="reg-phone">شماره تماس:</label>
+                <input type="tel" id="reg-phone" name="phone" required>
+            </div>
+
+            <div class="form-group">
+                <label for="reg-city">استان (اطلاعات تماس):</label>
+                <select id="reg-city" name="city">
+                    <option value="">انتخاب کنید...</option>
+                    <option value="tehran">تهران</option>
+                    <option value="mashhad">خراسان رضوی</option>
+                    <option value="isfahan">اصفهان</option>
+                    <option value="shiraz">فارس</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>جنسیت:</label>
+                <div class="inline-group">
+                    <input type="radio" id="gender-male" name="gender" value="male">
+                    <label for="gender-male">مرد</label>
+                    
+                    <input type="radio" id="gender-female" name="gender" value="female">
+                    <label for="gender-female">زن</label>
+                </div>
+            </div>
+
+            <div class="inline-group">
+                <input type="checkbox" id="accept-rules" name="rules" required>
+                <label for="accept-rules">قوانین و مقررات سایت را می‌پذیرم.</label>
+            </div>
+            
+            <button type="submit">ثبت‌نام</button>
+        </fieldset>
+    </form>
+
+</body>
+</html>
